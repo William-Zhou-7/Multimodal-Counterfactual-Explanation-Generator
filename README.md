@@ -44,8 +44,8 @@ Project Structure
 Setup and Installation
 Clone the repository:
 
-git clone [your-repository-url]
-cd [your-project-name]
+git clone https://github.com/William-Zhou-7/Multimodal-Counterfactual-Explanation-Generator.git
+cd Multimodal-Counterfactual-Explanation-Generator
 
 Create a Python virtual environment (recommended):
 
